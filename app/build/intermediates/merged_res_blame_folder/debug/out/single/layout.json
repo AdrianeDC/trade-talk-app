@@ -1,0 +1,158 @@
+[
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\dialog_price_warning.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\dialog_price_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\bottom_sheet_pick_item.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\bottom_sheet_pick_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_message_received.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_message_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\bottom_sheet_chat_options.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\bottom_sheet_chat_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_banner.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_contact.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\dialog_edit_profile.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\dialog_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_profile_grid.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_profile_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_discover.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_discover.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_add_product.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_add_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_setup_profile.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_setup_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_about.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "com.example.showcaseapp-mergeDebugResources-47:/layout/item_order.xml",
+        "source": "com.example.showcaseapp-main-50:/layout/item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_trade_request.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_trade_request.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_messages.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_messages.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\dialog_edit_product.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\dialog_edit_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_notification.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_message_sent.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_message_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\bottom_sheet_edit_product.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\bottom_sheet_edit_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_trade_request.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_trade_request.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_chat.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_product_detail.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_product_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_order_summary.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_order_summary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_conversation.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_conversation.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_menu.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\dialog_rate_user.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\dialog_rate_user.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_trade_inbox.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_trade_inbox.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_notifications.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_profile_product.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_profile_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_order_history.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_order_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_search_product.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_search_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_purchase.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_purchase.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\item_order.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-mergeDebugResources-47:\\layout\\dialog_forgot_password.xml",
+        "source": "C:\\Users\\Admin\\.gradle\\daemon\\9.0-milestone-1\\com.example.showcaseapp-main-50:\\layout\\dialog_forgot_password.xml"
+    }
+]
