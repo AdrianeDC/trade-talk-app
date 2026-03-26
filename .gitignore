@@ -1,0 +1,24 @@
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+cmake-build-*/
+
+# Build outputs
+build/
+bin/
+gen/
+
+# Log files
+*.log
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Secrets (IMPORTANT: Keep your API keys out of GitHub)
+google-services.json
